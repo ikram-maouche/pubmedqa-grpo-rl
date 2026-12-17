@@ -1,0 +1,13 @@
+# --- web app ---
+torch>=2.4
+transformers>=5.0
+accelerate>=1.0
+streamlit>=1.40
+# --- training notebook ---
+trl>=1.0
+peft>=0.17
+datasets>=3.0
+scikit-learn
+pandas
+matplotlib
+huggingface_hub

@@ -1,0 +1,3 @@
+model,accuracy,macro_f1,invalid_rate
+Qwen2.5-0.5B-Instruct (before RL),0.11,0.066,0.0
+"+ GRPO LoRA, best run R0 (after RL)",0.565,0.296,0.0

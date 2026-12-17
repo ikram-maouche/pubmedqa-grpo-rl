@@ -1,0 +1,7 @@
+outputs/*/
+final_model/
+smoke_out/
+__pycache__/
+.venv/
+nbrun.log
+*.safetensors

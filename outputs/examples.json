@@ -1,0 +1,42 @@
+[
+  {
+    "question": "Are physician estimates of asthma severity less accurate in black than in white patients?",
+    "gold": "yes",
+    "before_RL": "maybe",
+    "after_RL": "yes",
+    "raw_output": "yes",
+    "correct": true
+  },
+  {
+    "question": "Does a special interest in laparoscopy affect the treatment of acute cholecystitis?",
+    "gold": "yes",
+    "before_RL": "maybe",
+    "after_RL": "yes",
+    "raw_output": "yes",
+    "correct": true
+  },
+  {
+    "question": "Can transcranial direct current stimulation be useful in differentiating unresponsive wakefulness syndrome from minimally conscious state patients?",
+    "gold": "yes",
+    "before_RL": "maybe",
+    "after_RL": "yes",
+    "raw_output": "yes",
+    "correct": true
+  },
+  {
+    "question": "Are WHO/UNAIDS/UNICEF-recommended replacement milks for infants of HIV-infected mothers appropriate in the South African context?",
+    "gold": "no",
+    "before_RL": "maybe",
+    "after_RL": "yes",
+    "raw_output": "yes",
+    "correct": false
+  },
+  {
+    "question": "Cervical spine fractures in geriatric blunt trauma patients with low-energy mechanism: are clinical predictors adequate?",
+    "gold": "no",
+    "before_RL": "maybe",
+    "after_RL": "yes",
+    "raw_output": "yes",
+    "correct": false
+  }
+]

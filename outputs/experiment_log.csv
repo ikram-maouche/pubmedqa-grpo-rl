@@ -1,0 +1,3 @@
+run,parent,change,learning_rate,num_generations,temperature,beta,lora_r,val_accuracy,val_macro_f1,train_minutes,kept
+R0,-,(baseline config),0.0001,4,1.2,0.0,16,0.57,0.292,11.8,yes
+R1,R0,learning_rate=0.0003,0.0003,4,1.2,0.0,16,0.55,0.237,12.1,no
